@@ -22,7 +22,7 @@
   <script>
     (function () {
       var m = { "#escenarios": "/en-accion", "#paneles": "/paneles", "#funciones": "/funciones", "#para-quien": "/funciones",
-                "#asistente": "/asistente", "#descargar": "/descargar", "#privacidad": "/privacidad" };
+                "#asistente": "/asistente", "#descargar": "/descargar", "#privacidad": "/privacidad", "#cotizar": "/cotizar" };
       if (m[location.hash]) location.replace(m[location.hash]);
     })();
   </script>
@@ -44,7 +44,7 @@
         <li><a href="/privacidad">Privacidad</a></li>
       </ul>
       <div class="nav-cta">
-        <a href="/descargar" class="btn btn-orange btn-sm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg> Descargar</a>
+        <a href="/cotizar" class="btn btn-orange btn-sm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 18h4"/></svg> Cotizar gratis</a>
         <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </div>
     </div>
@@ -55,6 +55,7 @@
     <div class="container hero-grid">
       <div class="reveal">
         <span class="pill"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg> Seguridad Ciudadana · Perú</span>
+        <a href="/cotizar" class="hero-offer">Planes desde <b>S/ 19.90</b> al mes <span>Cotizar</span></a>
         <h1>Protege lo que más <span class="accent">importa</span></h1>
         <p class="lead">Guardian360 es la app de seguridad ciudadana más completa del Perú. Alertas en tiempo real, monitoreo familiar con ubicación exacta, asistente de voz, panel municipal y empresarial integrado.</p>
         <div class="hero-actions">
@@ -174,15 +175,18 @@
       <div class="audience">
         <div class="aud reveal">
           <div class="aud-img"><img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=700&q=80" alt="Familia" loading="lazy"><div class="aud-title"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M1 21a8 8 0 0 1 16 0M17 4a4 4 0 0 1 0 8M23 21a8 8 0 0 0-5-7.4"/></svg></i>Familias</div></div>
-          <div class="aud-body"><p>Mantén a tu familia conectada y segura en todo momento.</p><ul class="checks"><li>Monitoreo de cámara en tiempo real</li><li>Ubicación GPS de familiares</li><li>Alertas de emergencia</li><li>Mapa con comisarías y serenazgos</li><li>Asistente de voz Guardian</li></ul></div>
+          <div class="aud-body"><p>Mantén a tu familia conectada y segura en todo momento.</p><ul class="checks"><li>Monitoreo de cámara en tiempo real</li><li>Ubicación GPS de familiares</li><li>Alertas de emergencia</li><li>Mapa con comisarías y serenazgos</li><li>Asistente de voz Guardian</li></ul>
+            <a href="/cotizar?servicio=familiar" class="btn btn-light btn-sm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 18h4"/></svg> Cotizar plan Familiar</a></div>
         </div>
         <div class="aud reveal">
           <div class="aud-img"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=700&q=80" alt="Municipio" loading="lazy"><div class="aud-title"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></i>Municipios</div></div>
-          <div class="aud-body"><p>Gestiona tu equipo de seguridad con herramientas profesionales.</p><ul class="checks"><li>Panel de control municipal</li><li>Gestión de agentes</li><li>Asignación automática de emergencias</li><li>Gestión de vehículos</li><li>Control de asistencia de serenazgo</li><li>Exporta el reporte mensual de tu distrito</li><li>Panel web en tiempo real</li></ul></div>
+          <div class="aud-body"><p>Gestiona tu equipo de seguridad con herramientas profesionales.</p><ul class="checks"><li>Panel de control municipal</li><li>Gestión de agentes</li><li>Asignación automática de emergencias</li><li>Gestión de vehículos</li><li>Control de asistencia de serenazgo</li><li>Exporta el reporte mensual de tu distrito</li><li>Panel web en tiempo real</li></ul>
+            <a href="/cotizar?servicio=municipal" class="btn btn-light btn-sm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 18h4"/></svg> Cotizar plan Municipal</a></div>
         </div>
         <div class="aud reveal">
           <div class="aud-img"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="Empresa" loading="lazy"><div class="aud-title"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></i>Empresas</div></div>
-          <div class="aud-body"><p>Control total de tu equipo y recursos empresariales.</p><ul class="checks"><li>Registra el ingreso de personal</li><li>Control de asistencia</li><li>Gestión de trabajadores en campo</li><li>Gestión de vehículos</li><li>Control de combustible</li><li>Reportes en PDF por mes</li><li>Panel de control mediante TV o PC</li></ul></div>
+          <div class="aud-body"><p>Control total de tu equipo y recursos empresariales.</p><ul class="checks"><li>Registra el ingreso de personal</li><li>Control de asistencia</li><li>Gestión de trabajadores en campo</li><li>Gestión de vehículos</li><li>Control de combustible</li><li>Reportes en PDF por mes</li><li>Panel de control mediante TV o PC</li></ul>
+            <a href="/cotizar?servicio=empresarial" class="btn btn-light btn-sm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 18h4"/></svg> Cotizar plan Empresarial</a></div>
         </div>
       </div>
     </div>
@@ -221,7 +225,64 @@
     </div>
   </section>
 
-  <section style="padding-top:100px">
+
+  <section id="cotizar">
+    <div class="container quote">
+      <div class="quote-info reveal">
+        <span class="pill orange"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 18h4"/></svg> Cotiza gratis</span>
+        <h2>Cotiza tu plan <span class="blue">Guardian360</span></h2>
+        <p>Elige el servicio que necesitas, completa tus datos y te enviaremos una propuesta a tu medida. Sin compromiso.</p>
+        <a href="/cotizar#cotizar" class="price-tag" aria-label="Planes desde S/ 19.90 al mes"><div class="pt-main"><div><small>Planes desde</small><div class="pt-amount"><em>S/</em><strong>19</strong><sup>.90</sup></div></div><span class="per">al mes</span></div><div class="pt-side"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>¡Cotiza<br>ahora!</div></a>
+        <div class="q-perks">
+          <div><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M1 21a8 8 0 0 1 16 0M17 4a4 4 0 0 1 0 8M23 21a8 8 0 0 0-5-7.4"/></svg></i><div><b>Plan Familiar</b><span>Protección y monitoreo para toda tu familia.</span></div></div>
+          <div><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></i><div><b>Plan Municipal</b><span>Gestión de serenazgo y emergencias del distrito.</span></div></div>
+          <div><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></i><div><b>Plan Empresarial</b><span>Control de personal, vehículos y combustible.</span></div></div>
+        </div>
+        <a href="https://wa.me/51984713695" class="q-alt" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg><div><small>¿Prefieres escribirnos directamente?</small><b>+51 984713695</b></div></a>
+      </div>
+
+      <div class="q-card reveal">
+        <h3>Cotiza <span>gratis</span> tu servicio.</h3>
+        <p>Completa el formulario y te respondemos por WhatsApp.</p>
+        <form class="quote-form" novalidate>
+          <span class="q-label">¿Qué servicio necesitas? *</span>
+          <div class="q-services">
+            <label class="q-service"><input type="radio" name="servicio" value="Familiar" checked><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M1 21a8 8 0 0 1 16 0M17 4a4 4 0 0 1 0 8M23 21a8 8 0 0 0-5-7.4"/></svg>Familiar</span></label>
+            <label class="q-service"><input type="radio" name="servicio" value="Municipal"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>Municipal</span></label>
+            <label class="q-service"><input type="radio" name="servicio" value="Empresarial"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Empresarial</span></label>
+          </div>
+          <div class="q-fields">
+            <div class="full"><input type="text" name="nombre" placeholder="Nombre y apellido *" aria-label="Nombre y apellido" required data-req></div>
+            <div><input type="tel" name="celular" placeholder="Celular *" aria-label="Celular" required data-req inputmode="tel" maxlength="15"></div>
+            <div><input type="email" name="correo" placeholder="Correo electrónico" aria-label="Correo electrónico"></div>
+            <div class="full"><input type="text" name="ciudad" placeholder="Ciudad / distrito *" aria-label="Ciudad / distrito" required data-req></div>
+            <div class="q-extra" data-for="Familiar">
+              <div><select name="f_miembros" aria-label="Familiares a proteger" data-label="Familiares a proteger" required data-req><option value="">Familiares a proteger *</option><option>1 a 2</option><option>3 a 5</option><option>6 a 10</option><option>Más de 10</option></select></div>
+              <div><select name="f_interes" aria-label="Lo que más te interesa" data-label="Le interesa"><option value="">Lo que más te interesa</option><option>Ubicación en tiempo real</option><option>Alertas de emergencia</option><option>Cámara y audio en vivo</option><option>Todo el paquete</option></select></div>
+            </div>
+            <div class="q-extra" data-for="Municipal">
+              <div><input type="text" name="m_entidad" placeholder="Municipalidad *" aria-label="Municipalidad" required data-req data-label="Municipalidad"></div>
+              <div><input type="text" name="m_cargo" placeholder="Cargo *" aria-label="Cargo" required data-req data-label="Cargo"></div>
+              <div><select name="m_agentes" aria-label="N.° de agentes / serenos" data-label="Agentes / serenos" required data-req><option value="">N.° de agentes / serenos *</option><option>1 a 20</option><option>21 a 50</option><option>51 a 100</option><option>Más de 100</option></select></div>
+              <div><select name="m_vehiculos" aria-label="N.° de vehículos" data-label="Vehículos"><option value="">N.° de vehículos</option><option>Ninguno</option><option>1 a 5</option><option>6 a 20</option><option>Más de 20</option></select></div>
+            </div>
+            <div class="q-extra" data-for="Empresarial">
+              <div><input type="text" name="e_empresa" placeholder="Nombre de la empresa *" aria-label="Nombre de la empresa" required data-req data-label="Empresa"></div>
+              <div><input type="text" name="e_ruc" placeholder="RUC" aria-label="RUC" data-label="RUC" inputmode="numeric" maxlength="11"></div>
+              <div><select name="e_trabajadores" aria-label="N.° de trabajadores" data-label="Trabajadores" required data-req><option value="">N.° de trabajadores *</option><option>1 a 10</option><option>11 a 50</option><option>51 a 200</option><option>Más de 200</option></select></div>
+              <div><select name="e_vehiculos" aria-label="N.° de vehículos" data-label="Vehículos"><option value="">N.° de vehículos</option><option>Ninguno</option><option>1 a 5</option><option>6 a 20</option><option>Más de 20</option></select></div>
+            </div>
+            <div class="full"><textarea name="mensaje" placeholder="Cuéntanos qué necesitas (opcional)" aria-label="Mensaje"></textarea></div>
+          </div>
+          <label class="q-check"><input type="checkbox" name="acepto" required> <span>He leído y acepto la <a href="/privacidad" target="_blank">Política de Privacidad</a>.</span></label>
+          <button type="submit" class="btn btn-orange q-submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg> Enviar cotización por WhatsApp</button>
+          <p class="q-msg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
     <div class="container">
       <div class="cta reveal">
         <img src="/logo.png" alt="" aria-hidden="true">
@@ -252,6 +313,7 @@
           <li><a href="/funciones">Funciones</a></li>
           <li><a href="/asistente">Asistente de Voz</a></li>
           <li><a href="/descargar">Descargar</a></li>
+          <li><a href="/cotizar">Cotizar servicio</a></li>
         </ul>
       </div>
       <div>
